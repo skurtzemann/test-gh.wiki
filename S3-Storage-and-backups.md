@@ -1,5 +1,3 @@
-# S3 storage and backups
-
 ## `e.grdev.dev` backup failed
 
 [[img/S3-Storage-and-backups/e-grdev-net-backup-failed.png]]
