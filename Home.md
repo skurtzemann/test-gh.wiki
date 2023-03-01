@@ -1,1 +1,1 @@
-Welcome to the test-gh wiki!
+# `test-gh` Wiki
