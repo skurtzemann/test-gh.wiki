@@ -1,2 +1,2 @@
 Pages
-* [Home](https://github.com/skurtzemann/test-gh/wiki/Home.md)
+* [Home](https://github.com/skurtzemann/test-gh/wiki/Home)
